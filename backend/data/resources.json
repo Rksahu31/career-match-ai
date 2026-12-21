@@ -1,0 +1,14 @@
+[
+  {"skill":"Python","title":"Python Tutorial","url":"https://docs.python.org/3/tutorial/","level":"Beginner","weeks":2,"task":"Build a small data processing script"},
+  {"skill":"SQL","title":"PostgreSQL SQL Tutorial","url":"https://www.postgresql.org/docs/current/tutorial-sql.html","level":"Beginner","weeks":1,"task":"Query and join two tables"},
+  {"skill":"Pandas","title":"pandas Getting Started","url":"https://pandas.pydata.org/docs/getting_started/","level":"Beginner","weeks":1,"task":"Clean and summarize a CSV file"},
+  {"skill":"Scikit-learn","title":"scikit-learn User Guide","url":"https://scikit-learn.org/stable/user_guide.html","level":"Intermediate","weeks":2,"task":"Train and compare two classifiers"},
+  {"skill":"FastAPI","title":"FastAPI Tutorial","url":"https://fastapi.tiangolo.com/tutorial/","level":"Intermediate","weeks":1,"task":"Create a prediction API"},
+  {"skill":"Docker","title":"Docker Get Started","url":"https://docs.docker.com/get-started/","level":"Intermediate","weeks":1,"task":"Containerize an API"},
+  {"skill":"Statistics","title":"OpenStax Introductory Statistics","url":"https://openstax.org/details/books/introductory-statistics-2e","level":"Beginner","weeks":2,"task":"Compare distributions and confidence intervals"},
+  {"skill":"Power BI","title":"Microsoft Learn Power BI","url":"https://learn.microsoft.com/en-us/training/powerplatform/power-bi","level":"Beginner","weeks":1,"task":"Build a dashboard"},
+  {"skill":"JavaScript","title":"MDN JavaScript Guide","url":"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide","level":"Beginner","weeks":2,"task":"Build an interactive form"},
+  {"skill":"React","title":"React Learn","url":"https://react.dev/learn","level":"Intermediate","weeks":2,"task":"Build a small dashboard"},
+  {"skill":"Git","title":"Pro Git","url":"https://git-scm.com/book/en/v2","level":"Beginner","weeks":1,"task":"Create a project with branches"},
+  {"skill":"AWS","title":"AWS Getting Started","url":"https://aws.amazon.com/getting-started/","level":"Intermediate","weeks":2,"task":"Deploy a sample service"}
+]

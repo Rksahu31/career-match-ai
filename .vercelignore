@@ -1,0 +1,10 @@
+.venv
+.tools
+.models
+*.db
+tests
+data/synthetic_resumes.json
+frontend/node_modules
+frontend/dist
+__pycache__
+.deploy
